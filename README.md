@@ -11,6 +11,7 @@
 | [0047-permutations-ii](https://github.com/abhi940927/Dsa-and-Programing-Solutions-/tree/master/0047-permutations-ii) |
 | [0049-group-anagrams](https://github.com/abhi940927/Dsa-and-Programing-Solutions-/tree/master/0049-group-anagrams) |
 | [0051-n-queens](https://github.com/abhi940927/Dsa-and-Programing-Solutions-/tree/master/0051-n-queens) |
+| [0053-maximum-subarray](https://github.com/abhi940927/Dsa-and-Programing-Solutions-/tree/master/0053-maximum-subarray) |
 | [0162-find-peak-element](https://github.com/abhi940927/Dsa-and-Programing-Solutions-/tree/master/0162-find-peak-element) |
 | [0217-contains-duplicate](https://github.com/abhi940927/Dsa-and-Programing-Solutions-/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/abhi940927/Dsa-and-Programing-Solutions-/tree/master/0219-contains-duplicate-ii) |
@@ -173,6 +174,7 @@
 ## Divide and Conquer
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/abhi940927/Dsa-and-Programing-Solutions-/tree/master/0053-maximum-subarray) |
 | [0347-top-k-frequent-elements](https://github.com/abhi940927/Dsa-and-Programing-Solutions-/tree/master/0347-top-k-frequent-elements) |
 ## Quickselect
 |  |
@@ -228,6 +230,7 @@
 | ------- |
 | [0044-wildcard-matching](https://github.com/abhi940927/Dsa-and-Programing-Solutions-/tree/master/0044-wildcard-matching) |
 | [0045-jump-game-ii](https://github.com/abhi940927/Dsa-and-Programing-Solutions-/tree/master/0045-jump-game-ii) |
+| [0053-maximum-subarray](https://github.com/abhi940927/Dsa-and-Programing-Solutions-/tree/master/0053-maximum-subarray) |
 | [1578-minimum-time-to-make-rope-colorful](https://github.com/abhi940927/Dsa-and-Programing-Solutions-/tree/master/1578-minimum-time-to-make-rope-colorful) |
 ## Backtracking
 |  |
