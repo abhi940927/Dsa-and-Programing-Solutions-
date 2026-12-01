@@ -97,6 +97,7 @@
 | [0069-sqrtx](https://github.com/abhi940927/Dsa-and-Programing-Solutions-/tree/master/0069-sqrtx) |
 | [0162-find-peak-element](https://github.com/abhi940927/Dsa-and-Programing-Solutions-/tree/master/0162-find-peak-element) |
 | [1004-max-consecutive-ones-iii](https://github.com/abhi940927/Dsa-and-Programing-Solutions-/tree/master/1004-max-consecutive-ones-iii) |
+| [1201-ugly-number-iii](https://github.com/abhi940927/Dsa-and-Programing-Solutions-/tree/master/1201-ugly-number-iii) |
 ## Math
 |  |
 | ------- |
@@ -104,6 +105,7 @@
 | [0069-sqrtx](https://github.com/abhi940927/Dsa-and-Programing-Solutions-/tree/master/0069-sqrtx) |
 | [0258-add-digits](https://github.com/abhi940927/Dsa-and-Programing-Solutions-/tree/master/0258-add-digits) |
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/abhi940927/Dsa-and-Programing-Solutions-/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
+| [1201-ugly-number-iii](https://github.com/abhi940927/Dsa-and-Programing-Solutions-/tree/master/1201-ugly-number-iii) |
 | [2038-remove-colored-pieces-if-both-neighbors-are-the-same-color](https://github.com/abhi940927/Dsa-and-Programing-Solutions-/tree/master/2038-remove-colored-pieces-if-both-neighbors-are-the-same-color) |
 | [2125-number-of-laser-beams-in-a-bank](https://github.com/abhi940927/Dsa-and-Programing-Solutions-/tree/master/2125-number-of-laser-beams-in-a-bank) |
 ## Matrix
@@ -167,6 +169,7 @@
 | ------- |
 | [0258-add-digits](https://github.com/abhi940927/Dsa-and-Programing-Solutions-/tree/master/0258-add-digits) |
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/abhi940927/Dsa-and-Programing-Solutions-/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
+| [1201-ugly-number-iii](https://github.com/abhi940927/Dsa-and-Programing-Solutions-/tree/master/1201-ugly-number-iii) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -242,4 +245,24 @@
 |  |
 | ------- |
 | [0175-combine-two-tables](https://github.com/abhi940927/Dsa-and-Programing-Solutions-/tree/master/0175-combine-two-tables) |
+## Combinatorics
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/abhi940927/Dsa-and-Programing-Solutions-/tree/master/1201-ugly-number-iii) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/abhi940927/Dsa-and-Programing-Solutions-/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/abhi940927/Dsa-and-Programing-Solutions-/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/abhi940927/Dsa-and-Programing-Solutions-/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/abhi940927/Dsa-and-Programing-Solutions-/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
