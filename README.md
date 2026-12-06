@@ -13,6 +13,7 @@
 | [0051-n-queens](https://github.com/abhi940927/Dsa-and-Programing-Solutions-/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/abhi940927/Dsa-and-Programing-Solutions-/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/abhi940927/Dsa-and-Programing-Solutions-/tree/master/0055-jump-game) |
+| [0057-insert-interval](https://github.com/abhi940927/Dsa-and-Programing-Solutions-/tree/master/0057-insert-interval) |
 | [0162-find-peak-element](https://github.com/abhi940927/Dsa-and-Programing-Solutions-/tree/master/0162-find-peak-element) |
 | [0217-contains-duplicate](https://github.com/abhi940927/Dsa-and-Programing-Solutions-/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/abhi940927/Dsa-and-Programing-Solutions-/tree/master/0219-contains-duplicate-ii) |
