@@ -107,6 +107,7 @@
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/abhi940927/Dsa-and-Programing-Solutions-/tree/master/0050-powx-n) |
+| [0060-permutation-sequence](https://github.com/abhi940927/Dsa-and-Programing-Solutions-/tree/master/0060-permutation-sequence) |
 | [0069-sqrtx](https://github.com/abhi940927/Dsa-and-Programing-Solutions-/tree/master/0069-sqrtx) |
 | [0258-add-digits](https://github.com/abhi940927/Dsa-and-Programing-Solutions-/tree/master/0258-add-digits) |
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/abhi940927/Dsa-and-Programing-Solutions-/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
@@ -129,6 +130,7 @@
 | ------- |
 | [0044-wildcard-matching](https://github.com/abhi940927/Dsa-and-Programing-Solutions-/tree/master/0044-wildcard-matching) |
 | [0050-powx-n](https://github.com/abhi940927/Dsa-and-Programing-Solutions-/tree/master/0050-powx-n) |
+| [0060-permutation-sequence](https://github.com/abhi940927/Dsa-and-Programing-Solutions-/tree/master/0060-permutation-sequence) |
 | [0206-reverse-linked-list](https://github.com/abhi940927/Dsa-and-Programing-Solutions-/tree/master/0206-reverse-linked-list) |
 ## Two Pointers
 |  |
