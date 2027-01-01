@@ -108,6 +108,7 @@
 | ------- |
 | [0050-powx-n](https://github.com/abhi940927/Dsa-and-Programing-Solutions-/tree/master/0050-powx-n) |
 | [0060-permutation-sequence](https://github.com/abhi940927/Dsa-and-Programing-Solutions-/tree/master/0060-permutation-sequence) |
+| [0062-unique-paths](https://github.com/abhi940927/Dsa-and-Programing-Solutions-/tree/master/0062-unique-paths) |
 | [0069-sqrtx](https://github.com/abhi940927/Dsa-and-Programing-Solutions-/tree/master/0069-sqrtx) |
 | [0258-add-digits](https://github.com/abhi940927/Dsa-and-Programing-Solutions-/tree/master/0258-add-digits) |
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/abhi940927/Dsa-and-Programing-Solutions-/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
@@ -245,6 +246,7 @@
 | [0045-jump-game-ii](https://github.com/abhi940927/Dsa-and-Programing-Solutions-/tree/master/0045-jump-game-ii) |
 | [0053-maximum-subarray](https://github.com/abhi940927/Dsa-and-Programing-Solutions-/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/abhi940927/Dsa-and-Programing-Solutions-/tree/master/0055-jump-game) |
+| [0062-unique-paths](https://github.com/abhi940927/Dsa-and-Programing-Solutions-/tree/master/0062-unique-paths) |
 | [1578-minimum-time-to-make-rope-colorful](https://github.com/abhi940927/Dsa-and-Programing-Solutions-/tree/master/1578-minimum-time-to-make-rope-colorful) |
 ## Backtracking
 |  |
@@ -265,6 +267,7 @@
 ## Combinatorics
 |  |
 | ------- |
+| [0062-unique-paths](https://github.com/abhi940927/Dsa-and-Programing-Solutions-/tree/master/0062-unique-paths) |
 | [1201-ugly-number-iii](https://github.com/abhi940927/Dsa-and-Programing-Solutions-/tree/master/1201-ugly-number-iii) |
 ## Least Common Multiple
 |  |
