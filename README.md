@@ -15,6 +15,7 @@
 | [0055-jump-game](https://github.com/abhi940927/Dsa-and-Programing-Solutions-/tree/master/0055-jump-game) |
 | [0057-insert-interval](https://github.com/abhi940927/Dsa-and-Programing-Solutions-/tree/master/0057-insert-interval) |
 | [0059-spiral-matrix-ii](https://github.com/abhi940927/Dsa-and-Programing-Solutions-/tree/master/0059-spiral-matrix-ii) |
+| [0063-unique-paths-ii](https://github.com/abhi940927/Dsa-and-Programing-Solutions-/tree/master/0063-unique-paths-ii) |
 | [0162-find-peak-element](https://github.com/abhi940927/Dsa-and-Programing-Solutions-/tree/master/0162-find-peak-element) |
 | [0217-contains-duplicate](https://github.com/abhi940927/Dsa-and-Programing-Solutions-/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/abhi940927/Dsa-and-Programing-Solutions-/tree/master/0219-contains-duplicate-ii) |
@@ -119,6 +120,7 @@
 |  |
 | ------- |
 | [0059-spiral-matrix-ii](https://github.com/abhi940927/Dsa-and-Programing-Solutions-/tree/master/0059-spiral-matrix-ii) |
+| [0063-unique-paths-ii](https://github.com/abhi940927/Dsa-and-Programing-Solutions-/tree/master/0063-unique-paths-ii) |
 | [2125-number-of-laser-beams-in-a-bank](https://github.com/abhi940927/Dsa-and-Programing-Solutions-/tree/master/2125-number-of-laser-beams-in-a-bank) |
 ## Linked List
 |  |
@@ -247,6 +249,7 @@
 | [0053-maximum-subarray](https://github.com/abhi940927/Dsa-and-Programing-Solutions-/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/abhi940927/Dsa-and-Programing-Solutions-/tree/master/0055-jump-game) |
 | [0062-unique-paths](https://github.com/abhi940927/Dsa-and-Programing-Solutions-/tree/master/0062-unique-paths) |
+| [0063-unique-paths-ii](https://github.com/abhi940927/Dsa-and-Programing-Solutions-/tree/master/0063-unique-paths-ii) |
 | [1578-minimum-time-to-make-rope-colorful](https://github.com/abhi940927/Dsa-and-Programing-Solutions-/tree/master/1578-minimum-time-to-make-rope-colorful) |
 ## Backtracking
 |  |
